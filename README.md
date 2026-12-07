@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-hardcore)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-hardcore)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-hardcore)
 <!-- links:end -->
 
 An [AzerothCore](https://www.azerothcore.org/) module (WotLK 3.3.5a) that adds an opt-in
@@ -64,6 +65,8 @@ alongside it and have players opt into both for the full ruleset.
 ## Installation
 
 Clone into your AzerothCore `modules/` directory and rebuild the worldserver.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-hardcore).
 
 ## License
 
