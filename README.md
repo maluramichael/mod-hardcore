@@ -68,6 +68,12 @@ Clone into your AzerothCore `modules/` directory and rebuild the worldserver.
 
 Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-hardcore).
 
+## Built with mod-hardcore
+
+- [acore-thor-selfhost](https://github.com/nick-monto/acore-thor-selfhost) by nick-monto: an AzerothCore server that runs on the AYN Thor handheld and includes this module with local changes.
+
+Built something with this? Open an issue and I will add it.
+
 ## License
 
 Released under the GNU GPL v2 (or later).
